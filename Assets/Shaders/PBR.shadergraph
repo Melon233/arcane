@@ -23,6 +23,27 @@
         },
         {
             "m_Id": "7001bfed5ea84924ba85fd06fd66886a"
+        },
+        {
+            "m_Id": "7af4d1bcc8694ec89a446af7fbf27095"
+        },
+        {
+            "m_Id": "61d14e69055d4e24b9846251f73885fd"
+        },
+        {
+            "m_Id": "6a43e5d9c8454ad5b28ec8e69c236ca7"
+        },
+        {
+            "m_Id": "183617248dc94b68ad280155e8ac900a"
+        },
+        {
+            "m_Id": "48ef66a0f779418ebd8d7c8a11eb7aa7"
+        },
+        {
+            "m_Id": "3a83b25d2ca54d1aa36d4be8645b1626"
+        },
+        {
+            "m_Id": "d3f92468486044a9aaca246e789b4ba9"
         }
     ],
     "m_Keywords": [],
@@ -347,7 +368,7 @@
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 289.4999694824219,
+            "x": 289.0000305175781,
             "y": 311.0000305175781
         },
         "m_Blocks": [
@@ -584,9 +605,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -435.4999694824219,
-            "y": 1661.5001220703125,
-            "width": 207.9999542236328,
+            "x": -444.5000305175781,
+            "y": 1305.0,
+            "width": 207.99990844726563,
             "height": 432.0001220703125
         }
     },
@@ -620,7 +641,7 @@
         "tex2d"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -657,11 +678,51 @@
 }
 
 {
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "183617248dc94b68ad280155e8ac900a",
+    "m_Guid": {
+        "m_GuidSerialized": "55403b69-3d51-4673-acc6-8ce454c37f5e"
+    },
+    "m_Name": "SSS",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "SSS",
+    "m_DefaultReferenceName": "_SSS",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": 0.0,
+    "m_FloatType": 0,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    },
+    "m_SliderType": 0,
+    "m_SliderPower": 3.0,
+    "m_EnumType": 0,
+    "m_CSharpEnumString": "",
+    "m_EnumNames": [
+        "Default"
+    ],
+    "m_EnumValues": [
+        0
+    ]
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Texture2DMaterialSlot",
     "m_ObjectId": "18ace99caa7244f5a6e6abdbbc6a9f7a",
     "m_Id": 0,
-    "m_DisplayName": "Displacemnet Texture",
+    "m_DisplayName": "Displacement Texture",
     "m_SlotType": 1,
     "m_Hidden": false,
     "m_ShaderOutputName": "Out",
@@ -721,10 +782,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1494.9998779296875,
-            "y": 570.5,
-            "width": 183.5,
-            "height": 33.99993896484375
+            "x": -1300.0,
+            "y": 570.4999389648438,
+            "width": 197.0,
+            "height": 34.0
         }
     },
     "m_Slots": [
@@ -794,9 +855,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -671.5000610351563,
-            "y": 28.5000057220459,
-            "width": 131.0,
+            "x": -711.9999389648438,
+            "y": 234.49998474121095,
+            "width": 154.0,
             "height": 34.00001525878906
         }
     },
@@ -879,10 +940,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -340.5,
-            "y": 570.5,
-            "width": 112.99998474121094,
-            "height": 33.99993896484375
+            "x": 67.50004577636719,
+            "y": 362.0000305175781,
+            "width": 112.99992370605469,
+            "height": 34.000030517578128
         }
     },
     "m_Slots": [
@@ -963,6 +1024,46 @@
 }
 
 {
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "3a83b25d2ca54d1aa36d4be8645b1626",
+    "m_Guid": {
+        "m_GuidSerialized": "c1cb0b2d-6e74-4736-bc99-e18f8dbae61e"
+    },
+    "m_Name": "Sheen",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "Sheen",
+    "m_DefaultReferenceName": "_Sheen",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": 0.0,
+    "m_FloatType": 0,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    },
+    "m_SliderType": 0,
+    "m_SliderPower": 3.0,
+    "m_EnumType": 0,
+    "m_CSharpEnumString": "",
+    "m_EnumNames": [
+        "Default"
+    ],
+    "m_EnumValues": [
+        0
+    ]
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.SamplerStateMaterialSlot",
     "m_ObjectId": "3af61f90ced14d809f32fb83e9c0e71a",
@@ -1023,7 +1124,7 @@
         "tex2d"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -1062,10 +1163,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -435.5000305175781,
-            "y": 1166.0001220703125,
-            "width": 207.99996948242188,
-            "height": 432.0
+            "x": -431.9999694824219,
+            "y": 992.4998779296875,
+            "width": 183.00001525878907,
+            "height": 248.0
         }
     },
     "m_Slots": [
@@ -1098,7 +1199,7 @@
         "tex2d"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -1126,16 +1227,48 @@
 }
 
 {
+    "m_SGVersion": 3,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.ColorShaderProperty",
+    "m_ObjectId": "48ef66a0f779418ebd8d7c8a11eb7aa7",
+    "m_Guid": {
+        "m_GuidSerialized": "27103bd9-ff21-4c89-b5b5-4a7a7bec75d9"
+    },
+    "m_Name": "Subsurface Color",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "Subsurface Color",
+    "m_DefaultReferenceName": "_Subsurface_Color",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+    },
+    "isMainColor": false,
+    "m_ColorMode": 0
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Internal.Texture2DShaderProperty",
     "m_ObjectId": "491b633d0211421ab1fe6763ae3ad91e",
     "m_Guid": {
         "m_GuidSerialized": "e4669be4-14a5-4329-951b-889bd8ef744a"
     },
-    "m_Name": "Displacemnet Texture",
+    "m_Name": "Displacement Texture",
     "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "Displacemnet Texture",
-    "m_DefaultReferenceName": "_Displacemnet_Texture",
+    "m_RefNameGeneratedByDisplayName": "Displacement Texture",
+    "m_DefaultReferenceName": "_Displacement_Texture",
     "m_OverrideReferenceName": "",
     "m_GeneratePropertyBlock": true,
     "m_UseCustomSlotLabel": false,
@@ -1240,9 +1373,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -159.5,
-            "y": 1027.0,
-            "width": 208.00006103515626,
+            "x": -164.00006103515626,
+            "y": 870.5,
+            "width": 208.00001525878907,
             "height": 278.0
         }
     },
@@ -1260,12 +1393,52 @@
         "opposite"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
         "m_SerializableColors": []
     }
+}
+
+{
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "61d14e69055d4e24b9846251f73885fd",
+    "m_Guid": {
+        "m_GuidSerialized": "76b9a42c-ae12-463e-8815-7d74142ebff3"
+    },
+    "m_Name": "Specular",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "Specular",
+    "m_DefaultReferenceName": "_Specular",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": 0.0,
+    "m_FloatType": 0,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    },
+    "m_SliderType": 0,
+    "m_SliderPower": 3.0,
+    "m_EnumType": 0,
+    "m_CSharpEnumString": "",
+    "m_EnumNames": [
+        "Default"
+    ],
+    "m_EnumValues": [
+        0
+    ]
 }
 
 {
@@ -1280,9 +1453,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -215.00001525878907,
-            "y": 345.0000305175781,
-            "width": 122.99999237060547,
+            "x": 43.99996566772461,
+            "y": 570.5000610351563,
+            "width": 154.00006103515626,
             "height": 34.0
         }
     },
@@ -1305,6 +1478,46 @@
 }
 
 {
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "6a43e5d9c8454ad5b28ec8e69c236ca7",
+    "m_Guid": {
+        "m_GuidSerialized": "97ca2c7a-b506-434a-baeb-933dd5d12f90"
+    },
+    "m_Name": "Emission Strength",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "Emission Strength",
+    "m_DefaultReferenceName": "_Emission_Strength",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": 0.0,
+    "m_FloatType": 0,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    },
+    "m_SliderType": 0,
+    "m_SliderPower": 3.0,
+    "m_EnumType": 0,
+    "m_CSharpEnumString": "",
+    "m_EnumNames": [
+        "Default"
+    ],
+    "m_EnumValues": [
+        0
+    ]
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.SamplerStateMaterialSlot",
     "m_ObjectId": "6faf8096290f4c3b83d6af8e99f85321",
@@ -1324,10 +1537,10 @@
     "m_Guid": {
         "m_GuidSerialized": "f687a467-d10a-4961-8b4a-74853547b186"
     },
-    "m_Name": "Emission",
+    "m_Name": "Emission Color",
     "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "Emission",
-    "m_DefaultReferenceName": "_Emission",
+    "m_RefNameGeneratedByDisplayName": "Emission Color",
+    "m_DefaultReferenceName": "_Emission_Color",
     "m_OverrideReferenceName": "",
     "m_GeneratePropertyBlock": true,
     "m_UseCustomSlotLabel": false,
@@ -1451,6 +1664,38 @@
 }
 
 {
+    "m_SGVersion": 3,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.ColorShaderProperty",
+    "m_ObjectId": "7af4d1bcc8694ec89a446af7fbf27095",
+    "m_Guid": {
+        "m_GuidSerialized": "f275202c-fd40-48c6-9352-6e1dce146a32"
+    },
+    "m_Name": "Base Color",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "Base Color",
+    "m_DefaultReferenceName": "_Base_Color",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+    },
+    "isMainColor": false,
+    "m_ColorMode": 0
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.SamplerStateMaterialSlot",
     "m_ObjectId": "7ce943888f9b4267a46a3a23d23bd55b",
@@ -1475,9 +1720,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -700.0,
-            "y": 1206.5001220703125,
-            "width": 188.0,
+            "x": -766.0,
+            "y": 1027.0,
+            "width": 184.00006103515626,
             "height": 34.0
         }
     },
@@ -1521,11 +1766,11 @@
     "m_Guid": {
         "m_GuidSerialized": "a6f61c68-1e56-4464-8921-d68d95778468"
     },
-    "m_Name": "Base Texture",
+    "m_Name": "Color Texture",
     "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "Base Texture",
-    "m_DefaultReferenceName": "_Base_Texture",
-    "m_OverrideReferenceName": "",
+    "m_RefNameGeneratedByDisplayName": "Color Texture",
+    "m_DefaultReferenceName": "_Color_Texture",
+    "m_OverrideReferenceName": "_BaseMap",
     "m_GeneratePropertyBlock": true,
     "m_UseCustomSlotLabel": false,
     "m_CustomSlotLabel": "",
@@ -1655,10 +1900,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -435.5207214355469,
-            "y": 90.01223754882813,
-            "width": 0.0,
-            "height": 0.0
+            "x": -431.9999084472656,
+            "y": 186.99998474121095,
+            "width": 183.00001525878907,
+            "height": 247.9999542236328
         }
     },
     "m_Slots": [
@@ -1691,7 +1936,7 @@
         "tex2d"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -1710,10 +1955,10 @@
     "m_Guid": {
         "m_GuidSerialized": "bea033d5-31ae-40de-a2f0-2633065f1a2a"
     },
-    "m_Name": "Roughtness Texture",
+    "m_Name": "Roughness Texture",
     "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "Roughtness Texture",
-    "m_DefaultReferenceName": "_Roughtness_Texture",
+    "m_RefNameGeneratedByDisplayName": "Roughness Texture",
+    "m_DefaultReferenceName": "_Roughness_Texture",
     "m_OverrideReferenceName": "",
     "m_GeneratePropertyBlock": true,
     "m_UseCustomSlotLabel": false,
@@ -1756,7 +2001,7 @@
     "m_Type": "UnityEditor.ShaderGraph.Texture2DMaterialSlot",
     "m_ObjectId": "95577fea6695478d8da01af04c14bf59",
     "m_Id": 0,
-    "m_DisplayName": "Roughtness Texture",
+    "m_DisplayName": "Roughness Texture",
     "m_SlotType": 1,
     "m_Hidden": false,
     "m_ShaderOutputName": "Out",
@@ -1791,9 +2036,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -770.5000610351563,
-            "y": 1685.5001220703125,
-            "width": 223.49993896484376,
+            "x": -739.5001220703125,
+            "y": 1305.0,
+            "width": 223.50006103515626,
             "height": 34.0
         }
     },
@@ -1835,6 +2080,9 @@
     "m_Name": "",
     "m_ChildObjectList": [
         {
+            "m_Id": "7af4d1bcc8694ec89a446af7fbf27095"
+        },
+        {
             "m_Id": "858bbfbe4b6644138c330e676065d711"
         },
         {
@@ -1847,13 +2095,31 @@
             "m_Id": "dc780f4f52f04c8bb4969a2013141608"
         },
         {
-            "m_Id": "d00b40e68bce47db86c826a163afe6bf"
-        },
-        {
             "m_Id": "f88b8ed045d3438f84695a15c7f58e50"
         },
         {
+            "m_Id": "d00b40e68bce47db86c826a163afe6bf"
+        },
+        {
             "m_Id": "7001bfed5ea84924ba85fd06fd66886a"
+        },
+        {
+            "m_Id": "6a43e5d9c8454ad5b28ec8e69c236ca7"
+        },
+        {
+            "m_Id": "61d14e69055d4e24b9846251f73885fd"
+        },
+        {
+            "m_Id": "183617248dc94b68ad280155e8ac900a"
+        },
+        {
+            "m_Id": "48ef66a0f779418ebd8d7c8a11eb7aa7"
+        },
+        {
+            "m_Id": "3a83b25d2ca54d1aa36d4be8645b1626"
+        },
+        {
+            "m_Id": "d3f92468486044a9aaca246e789b4ba9"
         }
     ]
 }
@@ -1863,7 +2129,7 @@
     "m_Type": "UnityEditor.ShaderGraph.Vector4MaterialSlot",
     "m_ObjectId": "b06d72bc06cd40d5a3494bebf6a1fcd9",
     "m_Id": 0,
-    "m_DisplayName": "Emission",
+    "m_DisplayName": "Emission Color",
     "m_SlotType": 1,
     "m_Hidden": false,
     "m_ShaderOutputName": "Out",
@@ -1976,9 +2242,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1242.5,
-            "y": 529.0,
-            "width": 270.99993896484377,
+            "x": -1037.0,
+            "y": 528.9999389648438,
+            "width": 271.0,
             "height": 182.5
         }
     },
@@ -2039,7 +2305,7 @@
     "m_Type": "UnityEditor.ShaderGraph.Texture2DMaterialSlot",
     "m_ObjectId": "c27f4816a888461a988d618bd3e41950",
     "m_Id": 0,
-    "m_DisplayName": "Base Texture",
+    "m_DisplayName": "Color Texture",
     "m_SlotType": 1,
     "m_Hidden": false,
     "m_ShaderOutputName": "Out",
@@ -2223,6 +2489,46 @@
     },
     "m_Labels": [],
     "m_Channel": 0
+}
+
+{
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "d3f92468486044a9aaca246e789b4ba9",
+    "m_Guid": {
+        "m_GuidSerialized": "e0c29366-79e4-44d1-af57-a9bc5e3d7f43"
+    },
+    "m_Name": "Sheen Tint",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "Sheen Tint",
+    "m_DefaultReferenceName": "_Sheen_Tint",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": 0.0,
+    "m_FloatType": 0,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    },
+    "m_SliderType": 0,
+    "m_SliderPower": 3.0,
+    "m_EnumType": 0,
+    "m_CSharpEnumString": "",
+    "m_EnumNames": [
+        "Default"
+    ],
+    "m_EnumValues": [
+        0
+    ]
 }
 
 {
