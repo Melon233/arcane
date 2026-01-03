@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package gameplay_pb;
+
+message GameInfo {
+  repeated Player players = 1;
+}
+
+message Player {
+  int32     player_id = 1;
+  Transform transform = 2;
+  int32     hp        = 3;
+}
+
+message Transform {
+  Vector3 pos = 1;
+  Vector4 rot = 2;
+}
+
+message Vector3 {
+  int32 x = 1;
+  int32 y = 2;
+  int32 z = 3;
+}
+
+message Vector4{
+  int32 w = 1;
+  int32 x = 2;
+  int32 y = 3;
+  int32 z = 4;
+}

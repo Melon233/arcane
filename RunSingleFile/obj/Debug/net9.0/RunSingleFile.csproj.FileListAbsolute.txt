@@ -1,0 +1,15 @@
+D:\AppData\Unity\arcane\RunSingleFile\bin\Debug\net9.0\RunSingleFile.exe
+D:\AppData\Unity\arcane\RunSingleFile\bin\Debug\net9.0\RunSingleFile.deps.json
+D:\AppData\Unity\arcane\RunSingleFile\bin\Debug\net9.0\RunSingleFile.runtimeconfig.json
+D:\AppData\Unity\arcane\RunSingleFile\bin\Debug\net9.0\RunSingleFile.dll
+D:\AppData\Unity\arcane\RunSingleFile\bin\Debug\net9.0\RunSingleFile.pdb
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\RunSingleFile.GeneratedMSBuildEditorConfig.editorconfig
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\RunSingleFile.AssemblyInfoInputs.cache
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\RunSingleFile.AssemblyInfo.cs
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\RunSingleFile.csproj.CoreCompileInputs.cache
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\RunSingleFile.sourcelink.json
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\RunSingleFile.dll
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\refint\RunSingleFile.dll
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\RunSingleFile.pdb
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\RunSingleFile.genruntimeconfig.cache
+D:\AppData\Unity\arcane\RunSingleFile\obj\Debug\net9.0\ref\RunSingleFile.dll

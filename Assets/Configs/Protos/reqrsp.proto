@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package gameplay_pb;
+import "game.proto";
+
+message UpdateTransformReq {
+  Transform transform = 1;
+}
+
+message UpdateTransformRsp {
+
+}

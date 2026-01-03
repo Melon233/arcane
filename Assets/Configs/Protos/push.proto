@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package gameplay_pb;
+
+message MessageName {
+
+}
+
+message PushTransformInfo {
+
+}

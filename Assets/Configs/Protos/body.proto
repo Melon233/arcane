@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+package gameplay_pb;
+import "game.proto";
+
+message Body {
+  gameplay_pb.GameInfo game_info = 1;
+}
