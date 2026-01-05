@@ -18,7 +18,7 @@ namespace Xuan.Server
         private readonly TcpServer tcpServer;
 
         // private readonly byte[] buffer;
-        private DoubleBuffer buffer;
+        private LoopBuffer buffer;
         private ConcurrentQueue<Packet> sendQueue = new();
         private ConcurrentQueue<Packet> receiveQueue = new();
         private SemaphoreSlim sendSignal = new SemaphoreSlim(0);

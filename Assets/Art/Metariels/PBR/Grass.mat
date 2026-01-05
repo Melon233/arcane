@@ -25,19 +25,35 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _Ambient_Occlusion_Texture:
-        m_Texture: {fileID: 2800000, guid: 800e3c5ff54e9304f8495af0f03a09c9, type: 3}
+        m_Texture: {fileID: 2800000, guid: b9d518233d00d9144936156218c57c5d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 00da75803d3201d4caeb9f18ccae89b0, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Base_Texture:
         m_Texture: {fileID: 2800000, guid: d4ab9a891e1c0544da2de6e803d8de54, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _Displacement_Texture:
+        m_Texture: {fileID: 2800000, guid: b5c184fa97bea11428d3bf3f2f1f9185, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _Displacemnet_Texture:
         m_Texture: {fileID: 2800000, guid: 0995e0fada6725c46bc6bc36eb4ca8d0, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _Metalic_Texture:
+        m_Texture: {fileID: 2800000, guid: c26b2badf0ebadc46a2b534c2dc00d11, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _Normal_Texture:
-        m_Texture: {fileID: 2800000, guid: d68487250b700064385fa7228df31613, type: 3}
+        m_Texture: {fileID: 2800000, guid: efc18541cc38acf49935da5e8437d40f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Roughness_Texture:
+        m_Texture: {fileID: 2800000, guid: 7c071dae31e4c3441956a0ece7ee84c9, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Roughtness_Texture:
@@ -58,11 +74,19 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _Emission_Strength: 0
     - _Metalic: 0
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _SSS: 0
+    - _Sheen: 0
+    - _Sheen_Tint: 0
+    - _Specular: 0
     m_Colors:
+    - _Base_Color: {r: 1, g: 1, b: 1, a: 1}
     - _Emission: {r: 0, g: 0, b: 0, a: 1}
+    - _Emission_Color: {r: 0, g: 0, b: 0, a: 1}
+    - _Subsurface_Color: {r: 0, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &1710096202079450563

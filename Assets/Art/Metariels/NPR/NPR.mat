@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: NPR
-  m_Shader: {fileID: -6465566751694194690, guid: 5c61ec7cc97a9714190fff8a625343f7, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: d3aa1f3f846d35e4eab79c3bb95fbdf3, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -24,11 +24,31 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _Ambient_Occlusion_Texture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: 4e70403b8ca15fb4d8356bd8efd78a38, type: 3}
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Base_Texture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Displacement_Texture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Metalic_Texture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal_Texture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Roughness_Texture:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
@@ -53,16 +73,24 @@ Material:
     - _Ambient_Power: 0.1
     - _Brightness: 0
     - _Contrast: 1
+    - _Emission_Strength: 0
     - _Intensity: 0
-    - _Normal_Threshold: 0
+    - _Metalic: 0
+    - _Normal_Threshold: 0.03
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _SSS: 0
     - _Saturation: 1
+    - _Sheen: 0
+    - _Sheen_Tint: 0
+    - _Specular: 0
     m_Colors:
-    - _Base_Color: {r: 0.6226415, g: 0.4959006, b: 0.31132075, a: 1}
+    - _Base_Color: {r: 1, g: 0.92083126, b: 0.514151, a: 1}
     - _Edges: {r: -0.05, g: 0.05, b: 0, a: 0}
+    - _Emission_Color: {r: 0, g: 0, b: 0, a: 1}
     - _Emssion_Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Outline_Color: {r: 0, g: 0, b: 0, a: 1}
+    - _Outline_Color: {r: 1, g: 0, b: 0, a: 1}
+    - _Subsurface_Color: {r: 0, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &3943340681081707841

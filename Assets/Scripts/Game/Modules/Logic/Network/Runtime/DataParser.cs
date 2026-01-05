@@ -18,7 +18,16 @@ namespace Xuan.Network
             Array.Copy(bodyBytes, 0, packetBytes, Const.headLen, bodyBytes.Length);
             return packetBytes;
         }
-
+        // public Memory<byte> Encode(Packet packet)
+        // {
+        //     byte[] bodyBytes = packet.body.ToByteArray();
+        //     packet.head.bodyLen = bodyBytes.Length;
+        //     byte[] packetBytes = new byte[Const.headLen + bodyBytes.Length];
+        //     MemoryMarshal.Write(packetBytes.AsSpan(0, Const.headLen), ref packet.head);
+        //     Array.Copy(bodyBytes, 0, packetBytes, Const.headLen, bodyBytes.Length);
+        //     MemoryMarshal.Read(packet)
+        //     return packetBytes;
+        // }
         public int Decode(ReadOnlySpan<byte> data, out Packet packet)
         {
             if (data.Length < Const.headLen)

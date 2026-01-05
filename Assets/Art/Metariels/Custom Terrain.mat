@@ -59,13 +59,13 @@ Material:
     m_Ints: []
     m_Floats:
     - _Normal_End: 0.885
-    - _Normal_Start: 0.664
+    - _Normal_Start: 0.688
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _ScanDistance: 53.95437
-    - _ScanWidth: 3
+    - _ScanDistance: 16.358183
+    - _ScanWidth: 2
     m_Colors:
-    - _ScanOrigin: {r: 10.397487, g: 0, b: 35.159824, a: 0}
+    - _ScanOrigin: {r: 63.001595, g: 15.532322, b: 56.498394, a: 0}
     - _Scan_Color: {r: 0, g: 1.8640823, b: 8, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
