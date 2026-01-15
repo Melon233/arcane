@@ -16,14 +16,13 @@ namespace Xuan.Common
     public interface IModule
     {
         void OnCreate();
-        // void OnInject();
         void OnUpdate(float dt);
         void OnDelete();
     }
+
     public interface ITransformProvider
     {
         Vector3 GetPosition();
         void SetPosition(Vector3 pos);
-
     }
 }

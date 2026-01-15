@@ -4,7 +4,7 @@ using Xuan.Common;
 
 namespace Xuan.Item
 {
-    public class Item : IObject,ITransformProvider
+    public class Item : IObject, ITransformProvider
     {
         public IItemUser user;
         public ItemModule itemModule;
@@ -17,11 +17,11 @@ namespace Xuan.Item
         }
         public virtual void OnGet(IItemUser itemUser)
         {
-            
+
         }
         public virtual void OnUse()
         {
-            
+
         }
         public void GetEnum()
         {

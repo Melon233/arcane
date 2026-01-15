@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using Xuan.Common;
 using Xuan.Item;
 using Xuan.Skill;
+using Xuan.Sync;
 
 namespace Xuan.Player
 {
@@ -15,7 +16,7 @@ namespace Xuan.Player
     //我需要什么
 
 
-    public class PlayerModule : IPlayerModule
+    public class PlayerModule : IPlayerModule, ISyncDataProvider
     {
         protected Dictionary<int, Player> players = new();
 
@@ -48,6 +49,25 @@ namespace Xuan.Player
         }
 
         public void OnDelete()
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public byte[] GetSyncData()
+        {
+            foreach (var kv in players)
+            {
+                kv.Value.GetBytes();
+            }
+            return null;
+        }
+
+        public void SetSyncData(byte[] bytes)
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public List<int> GetActions()
         {
             throw new System.NotImplementedException();
         }
