@@ -37,9 +37,6 @@
 # Gradle cache directory
 .gradle/
 
-# VSCode config
-.vscode/
-
 # Rider config
 .idea/
 
