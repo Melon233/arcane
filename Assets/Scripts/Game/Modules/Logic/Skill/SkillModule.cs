@@ -29,7 +29,7 @@ namespace Xuan.Skill
 
         public void UseSkill(ISkillUser skillUser, int skillId, float[] parameters)
         {
-            if(skills.TryGetValue(skillId, out var skill))
+            if (skills.TryGetValue(skillId, out var skill))
             {
                 skill.OnUse(parameters);
             }
@@ -40,7 +40,7 @@ namespace Xuan.Skill
             throw new System.NotImplementedException();
         }
 
-        public void OnUpdate(float dt)
+        public void OnTick(float dt)
         {
             throw new System.NotImplementedException();
         }

@@ -7,7 +7,7 @@ namespace Xuan.Input
     {
         List<int> GetActions(int tick);
     }
-    public class InputModule : IModule,IInputModule
+    public class InputModule : IModule, IInputModule
     {
         List<List<int>> actions = new List<List<int>>();
 
@@ -26,7 +26,7 @@ namespace Xuan.Input
             throw new System.NotImplementedException();
         }
 
-        public void OnUpdate(float dt)
+        public void OnTick(float dt)
         {
             throw new System.NotImplementedException();
         }

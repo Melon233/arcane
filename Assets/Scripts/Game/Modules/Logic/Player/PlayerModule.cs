@@ -43,7 +43,7 @@ namespace Xuan.Player
             throw new System.NotImplementedException();
         }
 
-        public void OnUpdate(float dt)
+        public void OnTick(float dt)
         {
             throw new System.NotImplementedException();
         }

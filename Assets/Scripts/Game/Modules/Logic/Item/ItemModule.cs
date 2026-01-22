@@ -40,7 +40,7 @@ namespace Xuan.Item
             throw new System.NotImplementedException();
         }
 
-        public void OnUpdate(float dt)
+        public void OnTick(float dt)
         {
             throw new System.NotImplementedException();
         }

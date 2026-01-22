@@ -8,7 +8,7 @@ namespace Xuan.Common
         void GetEnum();
     }
 
-    public interface IObject:IIdProvider
+    public interface IObject : IIdProvider
     {
 
     }
@@ -16,7 +16,7 @@ namespace Xuan.Common
     public interface IModule
     {
         void OnCreate();
-        void OnUpdate(float dt);
+        void OnTick(float dt);
         void OnDelete();
     }
 
