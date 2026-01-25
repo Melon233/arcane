@@ -1,6 +1,6 @@
 using System;
 
-namespace Xuan
+namespace Xuan.Network
 {
     public class LoopBuffer
     {

@@ -1,10 +1,10 @@
 using System.Collections.Generic;
+using XuanSkill;
+using XuanSync;
 using Xuan.Common;
 using Xuan.Item;
-using Xuan.Skill;
-using Xuan.Sync;
 
-namespace Xuan.Player
+namespace XuanPlayer
 {
     //我提供什么
     public interface IPlayerModule : IModule
@@ -68,6 +68,11 @@ namespace Xuan.Player
         }
 
         public List<int> GetActions()
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public byte[] GetPushData()
         {
             throw new System.NotImplementedException();
         }

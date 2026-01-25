@@ -1,10 +1,10 @@
 using System.Collections.Generic;
 using UnityEngine;
 using Xuan.Buff;
+using XuanPlayer;
 using Xuan.Common;
-using Xuan.Player;
 
-namespace Xuan.Skill
+namespace XuanSkill
 {
     public interface ISkillModule : IModule
     {

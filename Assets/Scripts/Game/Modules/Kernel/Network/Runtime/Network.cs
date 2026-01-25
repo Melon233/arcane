@@ -3,7 +3,7 @@ using Xuan.Spec;
 
 namespace Xuan.Network
 {
-    public class NetworkModule : INetwork
+    public class NetworkModule : INetworkModule
     {
         private TcpClient tcpClient = new("127.0.0.1", 8080);
         private long tick;

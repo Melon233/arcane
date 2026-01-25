@@ -1,10 +1,9 @@
 using Xuan.Buff;
+using XuanSkill;
 using Xuan.Common;
 using Xuan.Item;
-using Xuan.Skill;
-using Xuan.Sync;
 
-namespace Xuan.Player
+namespace XuanPlayer
 {
     public class Player : ISkillUser, IItemUser, IBuffTaker, IObject
     {

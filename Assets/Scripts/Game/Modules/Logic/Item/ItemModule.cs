@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Numerics;
 using Xuan.Buff;
-using Xuan.Collision;
+using XuanCollision;
 using Xuan.Common;
 
 namespace Xuan.Item
@@ -54,6 +54,11 @@ namespace Xuan.Item
         {
             this.collisionModule = collisionModule;
             this.buffModule = buffModule;
+        }
+
+        public byte[] GetPushData()
+        {
+            throw new System.NotImplementedException();
         }
     }
 }

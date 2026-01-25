@@ -1,10 +1,8 @@
-using Xuan.Skill;
-
-namespace Xuan.Skill
+namespace XuanSkill
 {
     public class Skill1 : Skill
     {
-        public Skill1(SkillModule skillModule,ISkillUser user) : base(skillModule,user)
+        public Skill1(SkillModule skillModule, ISkillUser user) : base(skillModule, user)
         {
         }
 

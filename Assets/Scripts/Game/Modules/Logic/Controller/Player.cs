@@ -1,6 +1,6 @@
-using System;
 using GameplayPb;
 using UnityEngine;
+using Xuan.Boot;
 
 namespace Xuan.Presentaion
 {
@@ -22,7 +22,7 @@ namespace Xuan.Presentaion
         private void FixedUpdate()
         {
             player.Transform.Pos = transform.position.ToNetVector3();
-            Root.network.Send(1, new UpdateTransformReq()
+            Bootloader.Instance.networkModule.Send(1, new UpdateTransformReq()
             {
                 Transform = player.Transform,
             });

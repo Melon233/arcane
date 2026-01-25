@@ -1,8 +1,8 @@
 using Xuan.Item;
-using Xuan.Player;
-using Xuan.Skill;
+using XuanPlayer;
+using XuanSkill;
 
-namespace Xuan.Router
+namespace XuanRouter
 {
     public interface IRouterModule
     {
@@ -17,7 +17,7 @@ namespace Xuan.Router
         protected ISkillModule skillModule;
         protected IItemModule itemModule;
 
-        public void IPlayerUseSkill(int playerId, int skillId,float[] parameters)
+        public void IPlayerUseSkill(int playerId, int skillId, float[] parameters)
         {
             var skillUser = playerModule.GetSkillUser(playerId);
             skillModule.UseSkill(skillUser, skillId, parameters);

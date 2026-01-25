@@ -3,7 +3,7 @@ using System.Numerics;
 using Xuan.Buff;
 using Xuan.Common;
 
-namespace Xuan.Collision
+namespace XuanCollision
 {
     public interface ICollisionModule : IModule
     {

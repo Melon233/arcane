@@ -1,10 +1,8 @@
 using System.Collections.Generic;
 using Xuan.Common;
 using Xuan.Input;
-using Xuan.Item;
-using Xuan.Player;
 
-namespace Xuan.Sync
+namespace XuanSync
 {
     public interface ISyncModule
     {
@@ -14,7 +12,6 @@ namespace Xuan.Sync
     public interface ISyncDataProvider
     {
         byte[] GetSyncData();
-        List<int> GetActions();
         void SetSyncData(byte[] bytes);
     }
 
@@ -23,7 +20,6 @@ namespace Xuan.Sync
         public int tick;
         public byte[] worldBytes;
         public int hash;
-        public List<int> actions;
     }
     public class SyncModule : IModule, ISyncModule
     {
@@ -55,7 +51,6 @@ namespace Xuan.Sync
                 tick = ++curTick,
                 worldBytes = new byte[playerBytes.Length + itemBytes.Length],
                 hash = this.GetHashCode(),
-                actions = playerModule.GetActions()
             };
             System.Buffer.BlockCopy(playerBytes, 0, world.worldBytes, 0, playerBytes.Length);
             System.Buffer.BlockCopy(itemBytes, 0, world.worldBytes, playerBytes.Length, itemBytes.Length);

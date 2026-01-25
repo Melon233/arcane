@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
 using Xuan.Common;
 
 namespace Xuan.Input
@@ -9,7 +11,9 @@ namespace Xuan.Input
     }
     public class InputModule : IModule, IInputModule
     {
-        List<List<int>> actions = new List<List<int>>();
+        private List<List<int>> actions = new List<List<int>>();
+        private Keyboard keyboard = new Keyboard();
+        private Mouse mouse = new Mouse();
 
         public List<int> GetActions(int tick)
         {
@@ -28,7 +32,15 @@ namespace Xuan.Input
 
         public void OnTick(float dt)
         {
-            throw new System.NotImplementedException();
+            if (keyboard.wKey.wasPressedThisFrame)
+            {
+                Debug.Log("W key was pressed");
+            }
         }
+        public void OnMove(InputAction.CallbackContext context)
+        {
+
+        }
+
     }
 }

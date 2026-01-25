@@ -1,6 +1,4 @@
-using Xuan.Skill;
-
-namespace Xuan.Skill
+namespace XuanSkill
 {
     public class Skill2 : Skill
     {
