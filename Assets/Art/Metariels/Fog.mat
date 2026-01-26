@@ -37,9 +37,9 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _End_Distance: 32.43
-    - _Fog_Power: 1
-    - _Start_Distance: -22.8
+    - _End_Distance: 16.4
+    - _Fog_Power: 1.09
+    - _Start_Distance: 10.5
     m_Colors:
     - _Fog_Color: {r: 0.261659, g: 0.33061612, b: 0.5660378, a: 1}
   m_BuildTextureStacks: []
