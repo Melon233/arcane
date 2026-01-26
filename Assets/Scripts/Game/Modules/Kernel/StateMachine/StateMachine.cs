@@ -50,12 +50,17 @@ namespace Xuan
             throw new System.NotImplementedException();
         }
 
+        public void OnFixedUpdate()
+        {
+            throw new NotImplementedException();
+        }
+
         public void OnDelete()
         {
             throw new System.NotImplementedException();
         }
 
-        public void OnTick(float dt)
+        public void OnUpdate(float dt)
         {
             curState.OnTick(dt);
         }

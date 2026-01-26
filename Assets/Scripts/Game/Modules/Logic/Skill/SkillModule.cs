@@ -40,7 +40,12 @@ namespace XuanSkill
             throw new System.NotImplementedException();
         }
 
-        public void OnTick(float dt)
+        public void OnUpdate(float dt)
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public void OnFixedUpdate()
         {
             throw new System.NotImplementedException();
         }

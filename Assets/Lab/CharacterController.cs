@@ -35,6 +35,8 @@ namespace Xuan.Lab
         public bool leftFootGrounded;
         public bool rightFootGrounded;
         public bool isClimbing;
+
+        public AnimationCurve curve;
         private void Start()
         {
             animator = GetComponent<Animator>();
@@ -73,20 +75,20 @@ namespace Xuan.Lab
                 var rightHandRay = new Ray(rightHandTrans.position, transform.forward);
                 var leftFootRay = new Ray(leftFootTrans.position, transform.forward);
                 var rightFootRay = new Ray(rightFootTrans.position, transform.forward);
-                
+
                 Physics.Raycast(leftHandRay, out var LHHit, 2f, defaultMask);
                 Physics.Raycast(rightHandRay, out var RHHit, 2f, defaultMask);
                 Physics.Raycast(leftFootRay, out var LFHit, 2f, defaultMask);
                 Physics.Raycast(rightFootRay, out var RFHit, 2f, defaultMask);
 
-                leftHandIKTarPos = LHHit.point ;
+                leftHandIKTarPos = LHHit.point;
                 leftHandIKTarRot = Quaternion.FromToRotation(Vector3.up, LHHit.normal) * transform.rotation;
-                rightHandIKTarPos = RHHit.point ;
+                rightHandIKTarPos = RHHit.point;
                 rightHandIKTarRot = Quaternion.FromToRotation(Vector3.up, RHHit.normal) * transform.rotation;
 
                 leftFootIKTarPos = LFHit.point;
                 leftFootIKTarRot = Quaternion.FromToRotation(Vector3.up, LFHit.normal) * transform.rotation;
-                rightFootIKTarPos = RFHit.point ;
+                rightFootIKTarPos = RFHit.point;
                 rightFootIKTarRot = Quaternion.FromToRotation(Vector3.up, RFHit.normal) * transform.rotation;
 
                 animator.SetIKPosition(AvatarIKGoal.LeftHand, leftHandIKTarPos);
@@ -138,7 +140,7 @@ namespace Xuan.Lab
                 }
             }
 
-            
+
 
             // animator.SetLookAtWeight(1.0f,   // 总权重
             //     0.3f,   // 身体
@@ -160,10 +162,14 @@ namespace Xuan.Lab
                 return;
             Gizmos.color = Color.red;
 
-            Gizmos.DrawLine(leftHandTrans.position, leftHandIKTarPos);
-            Gizmos.DrawLine(rightHandTrans.position , rightHandIKTarPos);
-            Gizmos.DrawCube(leftHandIKTarPos, new Vector3(0.5f, 0.5f, 0.5f));
-            Gizmos.DrawCube(rightHandIKTarPos, new Vector3(0.5f, 0.5f, 0.5f));
+            if (isClimbing)
+            {
+                Gizmos.DrawLine(leftHandTrans.position, leftHandIKTarPos);
+                Gizmos.DrawLine(rightHandTrans.position, rightHandIKTarPos);
+                Gizmos.DrawCube(leftHandIKTarPos, new Vector3(0.5f, 0.5f, 0.5f));
+                Gizmos.DrawCube(rightHandIKTarPos, new Vector3(0.5f, 0.5f, 0.5f));
+
+            }
 
             Gizmos.DrawLine(leftFootTrans.position + Vector3.up, leftFootIKTarPos);
             Gizmos.DrawLine(rightFootTrans.position + Vector3.up, rightFootIKTarPos);

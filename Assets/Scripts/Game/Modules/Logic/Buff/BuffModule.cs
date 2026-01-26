@@ -88,12 +88,17 @@ namespace Xuan.Buff
             throw new System.NotImplementedException();
         }
 
-        public void OnTick(float dt)
+        public void OnUpdate(float dt)
         {
             foreach (var buff in buffs.Values)
             {
                 buff.OnUpdate(dt);
             }
+        }
+
+        public void OnFixedUpdate()
+        {
+            throw new System.NotImplementedException();
         }
 
         public void OnDelete()

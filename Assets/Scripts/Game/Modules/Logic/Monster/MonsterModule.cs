@@ -18,6 +18,11 @@ namespace Xuan.Monster
             throw new System.NotImplementedException();
         }
 
+        public void OnFixedUpdate()
+        {
+            throw new System.NotImplementedException();
+        }
+
         public void OnDelete()
         {
             throw new System.NotImplementedException();

@@ -10,13 +10,13 @@ namespace Xuan.Common
 
     public interface IObject : IIdProvider
     {
-
     }
 
     public interface IModule
     {
         void OnCreate();
-        void OnTick(float dt);
+        void OnUpdate(float dt);
+        void OnFixedUpdate();
         void OnDelete();
     }
 
