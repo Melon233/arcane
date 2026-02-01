@@ -37,10 +37,15 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _FallOffPower: 1.15
-    - _LowerEdge: 1.05
-    - _UpperEdge: 5
+    - _FallOffPower: 0.72
+    - _FogDensity: 3.69
+    - _FogEndHeight: 10.76
+    - _FogFalloff: 2.66
+    - _FogStartHeight: 1.97
+    - _FogStrength: 1
+    - _LowerEdge: -3
+    - _UpperEdge: 4.46
     m_Colors:
-    - _FogColor: {r: 0.51731044, g: 0.7625606, b: 0.8773585, a: 1}
+    - _FogColor: {r: 0.5372549, g: 0.79607844, b: 0.65882355, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

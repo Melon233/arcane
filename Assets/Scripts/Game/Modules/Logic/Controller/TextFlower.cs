@@ -29,17 +29,20 @@ namespace Xuan
             tmp = GetComponent<TMP_Text>();
             tokenSource = new();
             interval = 1 / printSpeed;
-            var str = "using System.Collections;using TMPro;using UnityEngine;namespace Xuanpublic class TextFlower : MonoBehaviourprivate WaitForSeconds waitForSeconds;";
+            // var str = "using System.Collections;using TMPro;using UnityEngine;namespace Xuanpublic class TextFlower : MonoBehaviourprivate WaitForSeconds waitForSeconds;";
+            tmp.SetText("");
+
             textInfo = tmp.textInfo;
             meshInfos = tmp.textInfo.meshInfo;
-
-            SetTextFlow(str);
+            // SetTextFlow(str);
 
         }
 
         public void SetTextFlow(string text)
         {
-            // tmp.SetText(text);
+            tokenSource.Cancel();
+            tokenSource = new();
+            tmp.SetText(text);
             tmp.ForceMeshUpdate();
             charInfos = tmp.textInfo.characterInfo;
 
