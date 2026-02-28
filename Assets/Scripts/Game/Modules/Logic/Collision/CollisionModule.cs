@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Numerics;
 using Xuan.Buff;
-using Xuan.Common;
+using Xuan.Infra;
 
 namespace XuanCollision
 {
@@ -32,6 +32,16 @@ namespace XuanCollision
         }
 
         public List<IBuffTaker> Overlap(Vector3 center, float radius)
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public void OnStart()
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public void OnUpdate()
         {
             throw new System.NotImplementedException();
         }

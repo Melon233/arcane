@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using Xuan.Common;
+using Xuan.Infra;
 
 namespace Xuan.Buff
 {
@@ -106,5 +106,14 @@ namespace Xuan.Buff
             throw new System.NotImplementedException();
         }
 
+        public void OnStart()
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public void OnUpdate()
+        {
+            throw new System.NotImplementedException();
+        }
     }
 }

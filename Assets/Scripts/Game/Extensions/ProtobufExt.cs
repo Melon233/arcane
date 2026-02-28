@@ -1,4 +1,4 @@
-using Xuan.Common;
+using Xuan.Infra;
 
 namespace Xuan
 {
@@ -20,11 +20,11 @@ namespace Xuan
 
         public static int ToNetInt(this float gameFloat)
         {
-            return (int)(gameFloat * Const.FloatToIntFactor);
+            return (int)(gameFloat * Config.FloatToIntFactor);
         }
         public static float ToGameFloat(this int netInt)
         {
-            return netInt * Const.IntToFloatFactor;
+            return netInt * Config.IntToFloatFactor;
         }
     }
 }

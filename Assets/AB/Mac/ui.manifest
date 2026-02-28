@@ -1,0 +1,42 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.0f1
+CRC: 508703292
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 180bebc839a695898cfbbad9082e3171
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 6a188e256c5a28c0427a96dfa814b11b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6bfcb36c20132545d663ef825af1def1
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Art/Models/3c.fbx
+- Assets/Art/Models/keqin.fbx
+- Assets/Art/Models/3c 2.fbx
+- Assets/Art/Models/3c 1.fbx
+Dependencies: []

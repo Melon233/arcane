@@ -1,6 +1,6 @@
 using System.Numerics;
 
-namespace Xuan.Common
+namespace Xuan.Infra
 {
     public interface IIdProvider
     {

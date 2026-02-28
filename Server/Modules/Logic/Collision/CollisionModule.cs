@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Numerics;
 using Xuan.Buff;
-using Xuan.Common;
+using Xuan.Infra;
 
 namespace Xuan.Server.Collision
 {

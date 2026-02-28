@@ -37,5 +37,10 @@ namespace Xuan.Network
             tcpClient.SendPacket(packet);
 
         }
+
+        public void OnStart()
+        {
+            throw new System.NotImplementedException();
+        }
     }
 }

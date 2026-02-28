@@ -1,4 +1,4 @@
-using Xuan.Common;
+using Xuan.Infra;
 
 namespace Xuan.Monster
 {
@@ -29,6 +29,16 @@ namespace Xuan.Monster
         }
 
         public void OnUpdate(float dt)
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public void OnStart()
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public void OnUpdate()
         {
             throw new System.NotImplementedException();
         }

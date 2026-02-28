@@ -1,5 +1,5 @@
 using Xuan.Buff;
-using Xuan.Common;
+using Xuan.Infra;
 using Xuan.Server.Item;
 using Xuan.Server.Skill;
 

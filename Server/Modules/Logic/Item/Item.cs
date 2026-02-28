@@ -1,6 +1,6 @@
 using System.Numerics;
 using UnityEngine.UIElements;
-using Xuan.Common;
+using Xuan.Infra;
 
 namespace Xuan.Server.Item
 {

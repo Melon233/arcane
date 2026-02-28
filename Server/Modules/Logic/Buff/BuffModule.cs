@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using Xuan.Common;
+using Xuan.Infra;
 using Xuan.Push;
 
 namespace Xuan.Server.Buff

@@ -1,4 +1,4 @@
-using Xuan.Common;
+using Xuan.Infra;
 
 namespace Xuan.Server.Skill
 {
@@ -30,7 +30,7 @@ namespace Xuan.Server.Skill
 
         public virtual void OnUse(float[] parameters)
         {
-            
+
         }
     }
 }

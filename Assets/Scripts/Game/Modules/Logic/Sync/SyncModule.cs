@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using Xuan.Common;
+using Xuan.Infra;
 using Xuan.Input;
 
 namespace XuanSync
@@ -80,6 +80,16 @@ namespace XuanSync
         public void OnUpdate(float dt)
         {
 
+        }
+
+        public void OnStart()
+        {
+            throw new System.NotImplementedException();
+        }
+
+        public void OnUpdate()
+        {
+            throw new System.NotImplementedException();
         }
     }
 }

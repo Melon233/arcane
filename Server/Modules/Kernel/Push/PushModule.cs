@@ -1,10 +1,10 @@
-using Xuan.Common;
+using Xuan.Infra;
 
 namespace Xuan.Push
 {
     public interface IPushModule
     {
-        void Push();    
+        void Push();
     }
     public interface IPushProvider
     {

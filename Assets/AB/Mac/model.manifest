@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.0f1
+CRC: 986106921
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9a05ad27c2bdf96bda6d011c3e4b358c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 657a0ba34d5a281dbe4570911016f23a
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ca3d975b467ef96741781003aff10945
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8ba56239acb7b6342a04e6a42507631a, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/BundleResources/Prefabs/Cube.prefab
+- Assets/BundleResources/Prefabs/Sphere.prefab
+Dependencies: []

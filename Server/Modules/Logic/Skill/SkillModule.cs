@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using Xuan.Buff;
-using Xuan.Common;
+using Xuan.Infra;
 using Xuan.Push;
 using Xuan.Server.Player;
 

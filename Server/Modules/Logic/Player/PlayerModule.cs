@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using Xuan.Common;
+using Xuan.Infra;
 using Xuan.Push;
 using Xuan.Server.Item;
 using Xuan.Server.Skill;
